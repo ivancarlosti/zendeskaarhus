@@ -60,6 +60,8 @@
   "logo_label": "Лого",
   "post_sharing_description": "Показване на икони за споделяне на постинга в социални мрежи",
   "post_sharing_label": "Социални мрежи",
+  "print_article_description": "Показване на бутон, който отпечатва само статията",
+  "print_article_label": "Печат",
   "recent_activity_description": "Показване на последната активност на началната страница",
   "recent_activity_label": "Последна активност",
   "recently_viewed_articles_description": "Показване на последно разглежданите статии",

@@ -60,6 +60,8 @@
   "logo_label": "Logo",
   "post_sharing_description": "Funktionen zum Teilen auf Social Media in Post anzeigen",
   "post_sharing_label": "Teilen auf Social Media",
+  "print_article_description": "Schaltfläche anzeigen, die nur den Beitrag druckt",
+  "print_article_label": "Drucken",
   "recent_activity_description": "Neueste Aktivität auf Homepage anzeigen",
   "recent_activity_label": "Neueste Aktivität",
   "recently_viewed_articles_description": "Zuletzt aufgerufene Beiträge anzeigen",

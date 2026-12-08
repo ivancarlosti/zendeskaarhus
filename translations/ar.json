@@ -60,6 +60,8 @@
   "logo_label": "شعار",
   "post_sharing_description": "إظهار مشاركة الوسائط الاجتماعية على منشور",
   "post_sharing_label": "المشاركة الاجتماعية",
+  "print_article_description": "إظهار زر يطبع المقال فقط",
+  "print_article_label": "طباعة",
   "recent_activity_description": "إظهار النشاط الحديث على الصفحة الرئيسية",
   "recent_activity_label": "النشاط الحديث",
   "recently_viewed_articles_description": "إظهار المقالات التي شوهدت حديثًا",

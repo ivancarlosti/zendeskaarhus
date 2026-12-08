@@ -67,6 +67,8 @@
   "logout_url_label": "URL de saída",
   "post_sharing_description": "Mostrar opções de compartilhamento em redes sociais na publicação",
   "post_sharing_label": "Compartilhamento em redes sociais",
+  "print_article_description": "Mostrar um botão que imprime apenas o artigo",
+  "print_article_label": "Imprimir",
   "recent_activity_description": "Mostrar atividade recente na página inicial",
   "recent_activity_label": "Atividade recente",
   "recently_viewed_articles_description": "Mostrar artigos visualizados recentemente",

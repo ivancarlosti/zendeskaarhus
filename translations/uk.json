@@ -60,6 +60,8 @@
   "logo_label": "Логотип",
   "post_sharing_description": "Показати репости публікації в соціальних мережах",
   "post_sharing_label": "Репости в соціальних мережах",
+  "print_article_description": "Показати кнопку, яка друкує лише статтю",
+  "print_article_label": "Друк",
   "recent_activity_description": "Показувати останні дії на головній сторінці",
   "recent_activity_label": "Нещодавня активність",
   "recently_viewed_articles_description": "Показати нещодавно переглянуті статті",

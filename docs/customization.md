@@ -126,6 +126,7 @@ defaults to `true`, so upgrading keeps the current rendering.
 | `show_article_votes` | "was this article helpful?" vote buttons | on |
 | `show_article_more_questions` | `request_callout` — "Have more questions? Submit a request" | on |
 | `show_follow_article` | follow button | on |
+| `show_print_article` | print button next to the follow button | on |
 | `show_recently_viewed_articles` | recently viewed articles | on |
 | `show_related_articles` | related articles | on |
 | `show_article_sharing` | social sharing | on |
@@ -135,6 +136,13 @@ the setting off removes the markup instead of hiding it with CSS: no empty
 borders or leftover spacing remain. `show_article_votes` and
 `show_article_more_questions` replace the `.article-votes { display: none; }`
 workaround that custom stylesheets needed before.
+
+`show_print_article` adds a **Print** button beside the follow button.
+`src/print.js` opens the browser print dialog, and the `@media print` rules in
+`styles/_print.scss` print only `.article-header` (title and author) and
+`.article-info` (body, content tags and attachments). The site header,
+breadcrumbs, sidebar, footer, vote/share controls, related articles and comments
+are removed, and the article card is flattened to the page.
 
 ## Custom settings
 
@@ -161,14 +169,14 @@ workaround that custom stylesheets needed before.
 
 | File | What it does |
 | --- | --- |
-| `sample/style.css.example` | Shows what an injected stylesheet is still for: a content convention (`ul li strong`), print layout, a phone-only code cap and a custom `.callout` class. Palette, layout, tables, figures and code blocks now come from the theme itself — see [Palette and typography](#palette-and-typography), [Layout](#layout) and [Rich text](#rich-text). |
+| `sample/style.css.example` | Shows what an injected stylesheet is still for: a content convention (`ul li strong`), a phone-only code cap and a custom `.callout` class. Palette, layout, tables, figures, code blocks and print now come from the theme itself — see [Palette and typography](#palette-and-typography), [Layout](#layout) and [Rich text](#rich-text). |
 | `sample/script.js.example` | Adds a "Show all" toggle below code blocks the height cap is hiding. Copying, the language badge and the scrollable, focusable `<pre>` are built in — see [Code blocks](#code-blocks); this sample only extends them and never adds a second copy button. |
 
 Rename the file to `style.css` / `script.js` before uploading — Theming Center
 validates the extension. An injected file is loaded after the theme's own
 `style.css`, so a selector that is more specific wins; reach for `!important`
-only where you have to beat an existing declaration (the print block in the
-sample does, its custom property and custom class do not).
+only where you have to beat an existing declaration (the sample's rules do not
+need it).
 
 `sample/` only holds examples: the files Guide looks for are the stubs in
 `settings/`, and both must stay in the theme.

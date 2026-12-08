@@ -60,6 +60,8 @@
   "logo_label": "Logo",
   "post_sharing_description": "Mostra condivisione sui social media nel post",
   "post_sharing_label": "Condivisione social media",
+  "print_article_description": "Mostra un pulsante che stampa solo l'articolo",
+  "print_article_label": "Stampa",
   "recent_activity_description": "Mostra attività recente nella home page",
   "recent_activity_label": "Attività recente",
   "recently_viewed_articles_description": "Mostra articoli visti di recente",

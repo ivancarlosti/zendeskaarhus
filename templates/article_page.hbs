@@ -87,9 +87,14 @@
           </div>
         </div>
 
-        {{#if settings.show_follow_article}}
-          <div class="article-subscribe">{{subscribe}}</div>
-        {{/if}}
+        <div class="article-actions">
+          {{#if settings.show_follow_article}}
+            <div class="article-subscribe">{{subscribe}}</div>
+          {{/if}}
+          {{#if settings.show_print_article}}
+            <button type="button" class="button article-print">{{t 'print_article_label'}}</button>
+          {{/if}}
+        </div>
       </header>
 
       <section class="article-info">

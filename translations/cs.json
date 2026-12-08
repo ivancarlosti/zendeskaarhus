@@ -60,6 +60,8 @@
   "logo_label": "Logo",
   "post_sharing_description": "Zobrazí u příspěvku sdílení na sociálních sítích.",
   "post_sharing_label": "Sdílení na sociálních sítích",
+  "print_article_description": "Zobrazit tlačítko, které vytiskne pouze článek",
+  "print_article_label": "Tisk",
   "recent_activity_description": "Zobrazí na domovské stránce nedávnou aktivitu.",
   "recent_activity_label": "Nedávná aktivita",
   "recently_viewed_articles_description": "Zobrazí nedávno zobrazené články.",

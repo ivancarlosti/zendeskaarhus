@@ -60,6 +60,8 @@
   "logo_label": "โลโก้",
   "post_sharing_description": "แสดงการแชร์ทางโซเชียลมีเดียบนโพสต์",
   "post_sharing_label": "การแชร์ทางโซเชียล",
+  "print_article_description": "แสดงปุ่มที่พิมพ์เฉพาะบทความ",
+  "print_article_label": "พิมพ์",
   "recent_activity_description": "แสดงกิจกรรมเมื่อเร็วๆ นี้บนหน้าหลัก",
   "recent_activity_label": "กิจกรรมเมื่อเร็วๆ นี้",
   "recently_viewed_articles_description": "แสดงบทความที่ดูล่าสุด",

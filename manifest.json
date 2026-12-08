@@ -362,6 +362,13 @@
           "value": true
         },
         {
+          "identifier": "show_print_article",
+          "type": "checkbox",
+          "description": "print_article_description",
+          "label": "print_article_label",
+          "value": true
+        },
+        {
           "identifier": "show_recently_viewed_articles",
           "type": "checkbox",
           "description": "recently_viewed_articles_description",

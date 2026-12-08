@@ -60,6 +60,8 @@
   "logo_label": "Logo",
   "post_sharing_description": "Näytä viestin jakaminen sosiaalisessa mediassa",
   "post_sharing_label": "Sosiaalinen jakaminen",
+  "print_article_description": "Näytä painike, joka tulostaa vain artikkelin",
+  "print_article_label": "Tulosta",
   "recent_activity_description": "Näytä viimeisin aktiviteetti kotisivulla",
   "recent_activity_label": "Viimeisin aktiviteetti",
   "recently_viewed_articles_description": "Näytä viimeksi katsotut artikkelit",

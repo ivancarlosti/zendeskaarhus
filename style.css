@@ -2007,6 +2007,12 @@ ul {
 .article-return-to-top-icon {
   transform: rotate(0.5turn);
 }
+.article-actions {
+  align-items: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
 .article td > p:first-child,
 .article th > p:first-child {
   margin-top: 0;
@@ -5327,5 +5333,42 @@ zd-summary-block {
     max-height: none;
     overflow: visible;
     padding-top: 16px;
+  }
+}
+/* Print
+ *
+ * The Print button on the article page prints the article itself. The site
+ * furniture and the interactive blocks inside the article card are hidden, and
+ * the card is flattened so the text starts at the top of the page. Code blocks
+ * already drop their height cap and copy controls in print (see
+ * styles/_code-blocks.scss).
+ */
+@media print {
+  .container-divider,
+  .header,
+  .sub-nav,
+  .footer,
+  .article-sidebar,
+  .article-actions {
+    display: none !important;
+  }
+  /* Only the article header (title and author) and the article content print.
+     The footer, related articles, comments and any future block are dropped. */
+  .article > :not(.article-header):not(.article-info) {
+    display: none !important;
+  }
+  .container {
+    max-width: none;
+    padding: 0;
+  }
+  .article-container {
+    display: block;
+  }
+  .article {
+    background-color: transparent !important;
+    border-radius: 0 !important;
+    margin: 0 !important;
+    max-width: none;
+    padding: 0 !important;
   }
 }

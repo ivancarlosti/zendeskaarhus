@@ -60,6 +60,8 @@
   "logo_label": "Logotyp",
   "post_sharing_description": "Visa delning på sociala medier i inlägg",
   "post_sharing_label": "Social delning",
+  "print_article_description": "Visa en knapp som bara skriver ut artikeln",
+  "print_article_label": "Skriv ut",
   "recent_activity_description": "Visa senaste aktiviteter på hemsidan",
   "recent_activity_label": "Senaste aktiviteter",
   "recently_viewed_articles_description": "Visa senast visade artiklar",

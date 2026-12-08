@@ -60,6 +60,8 @@
   "logo_label": "Logo",
   "post_sharing_description": "Vis hvordan innlegg er delt i sosiale medier",
   "post_sharing_label": "Deling i sosiale medier",
+  "print_article_description": "Vis en knapp som bare skriver ut artikkelen",
+  "print_article_label": "Skriv ut",
   "recent_activity_description": "Vis nylig aktivitet på hjemmesiden",
   "recent_activity_label": "Nylig aktivitet",
   "recently_viewed_articles_description": "Vis nylig viste artikler",

@@ -60,6 +60,8 @@
   "logo_label": "ロゴ",
   "post_sharing_description": "ソーシャルメディアへの共有を投稿に表示します",
   "post_sharing_label": "ソーシャルメディアへの共有",
+  "print_article_description": "記事のみを印刷するボタンを表示する",
+  "print_article_label": "印刷",
   "recent_activity_description": "ホームページに最近のアクティビティを表示します",
   "recent_activity_label": "最近のアクティビティ",
   "recently_viewed_articles_description": "最近表示した記事を表示します",

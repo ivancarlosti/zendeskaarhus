@@ -60,6 +60,8 @@
   "logo_label": "Λογότυπο",
   "post_sharing_description": "Εμφάνιση κοινοποίησης σε μέσα κοινωνικής δικτύωσης σε αναρτήσεις",
   "post_sharing_label": "Κοινοποίηση σε μέσα κοινωνικής δικτύωσης",
+  "print_article_description": "Εμφάνιση κουμπιού που εκτυπώνει μόνο το άρθρο",
+  "print_article_label": "Εκτύπωση",
   "recent_activity_description": "Εμφάνιση πρόσφατης δραστηριότητας στην αρχική σελίδα",
   "recent_activity_label": "Πρόσφατη δραστηριότητα",
   "recently_viewed_articles_description": "Εμφάνιση άρθρων που προβλήθηκαν πρόσφατα",

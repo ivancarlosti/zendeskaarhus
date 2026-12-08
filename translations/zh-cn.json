@@ -60,6 +60,8 @@
   "logo_label": "徽标",
   "post_sharing_description": "在帖子显示社交媒体分享功能",
   "post_sharing_label": "社交分享",
+  "print_article_description": "显示仅打印文章的按钮",
+  "print_article_label": "打印",
   "recent_activity_description": "在主页显示最近的活动",
   "recent_activity_label": "最近的活动",
   "recently_viewed_articles_description": "显示最近查看的文章",

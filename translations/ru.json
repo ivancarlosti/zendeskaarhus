@@ -60,6 +60,8 @@
   "logo_label": "Логотип",
   "post_sharing_description": "Показывать социальные сети, в которых опубликована публикация",
   "post_sharing_label": "Социальные сети",
+  "print_article_description": "Показать кнопку, которая печатает только статью",
+  "print_article_label": "Печать",
   "recent_activity_description": "Показывать последние действия на главной странице",
   "recent_activity_label": "Последние действия",
   "recently_viewed_articles_description": "Показывать недавно просмотренные статьи",

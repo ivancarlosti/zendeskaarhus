@@ -221,6 +221,13 @@
     }
   }
 
+  &-actions {
+    align-items: flex-start;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
   &-subscribe button {
     @extend .button;
     &[data-selected="true"] {

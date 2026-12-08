@@ -12,7 +12,7 @@
  * style* (rename it to `style.css` first) or paste the rules into the theme's
  * own `style.css`.
  *
- * The four examples are independent — keep the ones you need.
+ * The three examples are independent — keep the ones you need.
  */
 
 /* 1. Content convention: the bold lead-in of a list item is a warning.
@@ -23,30 +23,7 @@
   color: #CC3340;
 }
 
-/* 2. Printing an article. The theme already un-caps and un-scrolls code blocks
-      and hides the copy button when printing; hide the furniture around the
-      text as well and flatten the cards. */
-@media print {
-  .header,
-  .sub-nav,
-  .footer,
-  .article-sidebar,
-  .article-footer,
-  .article-relatives,
-  .article-votes,
-  .share {
-    display: none !important;
-  }
-
-  .article {
-    background-color: transparent !important;
-    border-radius: 0 !important;
-    margin: 0 !important;
-    padding: 0 !important;
-  }
-}
-
-/* 3. A shorter code cap on phones. `--code-block-max-height` is the documented
+/* 2. A shorter code cap on phones. `--code-block-max-height` is the documented
       hook (theme default: 24rem); the theme reads it as a custom property, so
       no `!important` is needed. */
 @media (max-width: 768px) {
@@ -55,7 +32,7 @@
   }
 }
 
-/* 4. Your own components. The rich text editor keeps the classes you type in
+/* 3. Your own components. The rich text editor keeps the classes you type in
       its HTML view, so a callout is one rule away. */
 .callout {
   background-color: #F1F5F9;

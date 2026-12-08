@@ -67,6 +67,8 @@
   "logout_url_label": "Logout URL",
   "post_sharing_description": "Show social media sharing on post",
   "post_sharing_label": "Social sharing",
+  "print_article_description": "Show a button that prints only the article",
+  "print_article_label": "Print",
   "recent_activity_description": "Show recent activity on home page",
   "recent_activity_label": "Recent activity",
   "recently_viewed_articles_description": "Show recently viewed articles",

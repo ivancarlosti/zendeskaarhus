@@ -60,6 +60,8 @@
   "logo_label": "Embléma",
   "post_sharing_description": "Közösségi megosztás lehetőségének megjelenítése a bejegyzéshez",
   "post_sharing_label": "Közösségi megosztás",
+  "print_article_description": "Csak a cikket kinyomtató gomb megjelenítése",
+  "print_article_label": "Nyomtatás",
   "recent_activity_description": "Legutóbbi tevékenység megjelenítése a kezdőlapon",
   "recent_activity_label": "Legutóbbi tevékenység",
   "recently_viewed_articles_description": "Legutóbb megtekintett cikkek megjelenítése",

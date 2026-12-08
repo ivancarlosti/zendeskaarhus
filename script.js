@@ -1151,4 +1151,16 @@
 
   window.addEventListener("DOMContentLoaded", startCodeBlocks, { once: true });
 
+  // Print the article without the page furniture around it.
+
+  function initPrintButtons() {
+    document.querySelectorAll(".article-print").forEach((button) => {
+      button.addEventListener("click", () => {
+        window.print();
+      });
+    });
+  }
+
+  window.addEventListener("DOMContentLoaded", initPrintButtons);
+
 })();

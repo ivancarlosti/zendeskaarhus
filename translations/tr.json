@@ -60,6 +60,8 @@
   "logo_label": "Logo",
   "post_sharing_description": "Gönderide sosyal medya paylaşımını göster",
   "post_sharing_label": "Sosyal paylaşım",
+  "print_article_description": "Yalnızca makaleyi yazdıran bir düğme göster",
+  "print_article_label": "Yazdır",
   "recent_activity_description": "Ana sayfada son faaliyeti göster",
   "recent_activity_label": "Son faaliyet",
   "recently_viewed_articles_description": "Yakında görüntülenen makaleleri göster",

@@ -6,3 +6,4 @@ import "./share";
 import "./search";
 import "./forms";
 import "./code-blocks";
+import "./print";

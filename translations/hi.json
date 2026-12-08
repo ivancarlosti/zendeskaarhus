@@ -60,6 +60,8 @@
   "logo_label": "लोगो",
   "post_sharing_description": "पोस्ट पर सोशल मीडिया साझाकरण दिखाएं",
   "post_sharing_label": "सामाजिक साझाकरण",
+  "print_article_description": "केवल लेख प्रिंट करने वाला बटन दिखाएं",
+  "print_article_label": "प्रिंट",
   "recent_activity_description": "होम पेज पर हाल ही की गतिविधि दिखाएं",
   "recent_activity_label": "हाल ही की गतिविधि",
   "recently_viewed_articles_description": "हाल में देखे गए आलेख दिखाएं",
