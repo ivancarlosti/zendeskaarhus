@@ -1,3 +1,10 @@
+## [1.6.1](https://github.com/ivancarlosti/zendeskaarhus/compare/v1.6.0...v1.6.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **article-page:** use literal Print label for print button ([8a2dd87](https://github.com/ivancarlosti/zendeskaarhus/commit/8a2dd872e490e21683bd93e08f68a69626fe7298))
+
 # [1.6.0](https://github.com/ivancarlosti/zendeskaarhus/compare/v1.5.5...v1.6.0) (2026-12-08)
 
 
