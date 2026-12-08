@@ -1679,7 +1679,6 @@ ul {
 @media (min-width: 768px) {
   .article-header {
     flex-direction: row;
-    margin-top: 0;
   }
 }
 .article-avatar {
@@ -1689,6 +1688,7 @@ ul {
   margin-bottom: 10px;
 }
 .article-title {
+  margin-bottom: 10px;
   overflow: hidden;
   text-overflow: ellipsis;
   max-width: 100%;

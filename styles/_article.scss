@@ -47,7 +47,6 @@
 
     @include tablet {
       flex-direction: row;
-      margin-top: 0;
     }
   }
 
@@ -60,6 +59,7 @@
   }
 
   &-title {
+    margin-bottom: 10px;
     overflow: hidden;
     text-overflow: ellipsis;
     max-width: 100%;

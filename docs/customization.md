@@ -144,10 +144,11 @@ workaround that custom stylesheets needed before.
 breadcrumbs, sidebar, footer, vote/share controls, related articles and comments
 are removed, and the article card is flattened to the page.
 
-The button label is the literal **Print** so it renders even when a custom theme
-translation key is not exposed to `{{t}}` by the Help Center. `print_article_label`
-stays in the locale files because the settings panel uses it for the checkbox
-label; replace the literal in `templates/article_page.hbs` to change the text.
+The button label is localized from `src/print-labels.js` by `src/print.js`,
+because Zendesk's `t` helper does not expose custom theme keys to templates.
+The map mirrors `print_article_label` in `translations/*.json`; `print.spec.js`
+fails when a locale is out of sync. The literal `Print` in the template is the
+fallback before JavaScript runs.
 
 ## Custom settings
 

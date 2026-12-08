@@ -1151,10 +1151,76 @@
 
   window.addEventListener("DOMContentLoaded", startCodeBlocks, { once: true });
 
+  // Print button labels.
+  //
+  // Zendesk's `t` helper only exposes built-in Help Center keys to templates,
+  // so `src/print.js` localizes the button itself. Keep this map in sync with
+  // `print_article_label` in translations/*.json (checked by print.spec.js).
+
+  const PRINT_LABELS = {
+    "ar": "طباعة",
+    "bg": "Печат",
+    "cs": "Tisk",
+    "da": "Udskriv",
+    "de": "Drucken",
+    "el": "Εκτύπωση",
+    "en-ca": "Print",
+    "en-gb": "Print",
+    "en-us": "Print",
+    "es-419": "Imprimir",
+    "es-es": "Imprimir",
+    "es": "Imprimir",
+    "fi": "Tulosta",
+    "fr-ca": "Imprimer",
+    "fr": "Imprimer",
+    "he": "הדפסה",
+    "hi": "प्रिंट",
+    "hu": "Nyomtatás",
+    "id": "Cetak",
+    "it": "Stampa",
+    "ja": "印刷",
+    "ko": "인쇄",
+    "nl": "Afdrukken",
+    "no": "Skriv ut",
+    "pl": "Drukuj",
+    "pt-br": "Imprimir",
+    "pt": "Imprimir",
+    "ro": "Tipărire",
+    "ru": "Печать",
+    "sk": "Tlačiť",
+    "sv": "Skriv ut",
+    "th": "พิมพ์",
+    "tr": "Yazdır",
+    "uk": "Друк",
+    "vi": "In",
+    "zh-cn": "打印",
+    "zh-tw": "列印",
+  };
+
   // Print the article without the page furniture around it.
+
+
+  /**
+   * Returns the print button label for a Help Center locale.
+   *
+   * Zendesk's `t` helper only exposes built-in Help Center keys to templates, so
+   * the custom `print_article_label` translations are applied here instead.
+   *
+   * @param {string | undefined} locale
+   * @returns {string}
+   */
+  function getPrintLabel(locale) {
+    if (!locale) return PRINT_LABELS["en-us"];
+
+    const normalized = String(locale).toLowerCase().replace(/_/g, "-");
+    const language = normalized.split("-")[0];
+
+    return PRINT_LABELS[normalized] || PRINT_LABELS[language] || PRINT_LABELS["en-us"];
+  }
 
   function initPrintButtons() {
     document.querySelectorAll(".article-print").forEach((button) => {
+      button.textContent = getPrintLabel(button.dataset.locale);
       button.addEventListener("click", () => {
         window.print();
       });
