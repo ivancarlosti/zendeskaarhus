@@ -92,7 +92,9 @@
             <div class="article-subscribe">{{subscribe}}</div>
           {{/if}}
           {{#if settings.show_print_article}}
-            <button type="button" class="button article-print">{{t 'print_article_label'}}</button>
+            {{!-- A literal label keeps the button visible even when the Help
+                 Center does not expose custom keys to `t`. --}}
+            <button type="button" class="button article-print">Print</button>
           {{/if}}
         </div>
       </header>
