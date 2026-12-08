@@ -1,3 +1,10 @@
+# [1.7.0](https://github.com/ivancarlosti/zendeskaarhus/compare/v1.6.1...v1.7.0) (2026-12-08)
+
+
+### Features
+
+* **print:** localize print button label by Help Center locale ([b0305bd](https://github.com/ivancarlosti/zendeskaarhus/commit/b0305bd53f6bb902aed8402ec10b4d5d38a245df))
+
 ## [1.6.1](https://github.com/ivancarlosti/zendeskaarhus/compare/v1.6.0...v1.6.1) (2026-12-08)
 
 
