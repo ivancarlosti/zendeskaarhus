@@ -25,12 +25,19 @@ packages sit under `@zendesk/zcli` and Jest and cannot be bumped directly:
 
 | Override | Why |
 | --- | --- |
-| `minimatch@>=7.0.0 <11.0.1` → `11.0.9` | `GHSA-g3hv-75wg-m249` (ReDoS) is only patched in 11.0.1+; nothing in the tree calls the removed 9.x API |
-| `glob@^10.0.0` → `14.0.2` | `glob` 10 drives `minimatch` 9 and silently returns no matches with `minimatch` 11; 14.0.2 already depends on `minimatch@^11` and keeps `globSync`/`glob.sync`, `posix`, `ignore` and `dot` |
+| `glob@<14.0.6` → `15.0.3` | `GHSA-c6wh-w8c3-cv3g` (ignored-pattern bypass) and `GHSA-qxr8-q827-836c` (brace-growth amplification) are only patched in 14.0.6+; the tree had four copies (13.0.7 from Jest, 8.1.0 under `@rollup/plugin-commonjs`, 7.2.3 under `rimraf`/`archiver-utils`) and every one of them has to move for the advisory to clear. `glob` 15 still exports `glob`, `glob.sync`, `globSync`, `hasMagic`, `Ignore` and `escape`; only the `globStream*` helpers were dropped and nothing here imports them. It also depends on `minimatch@^11.0.12`, which removes the reason the old `glob@^10` override existed |
+| `minimatch@>=7.0.0 <11.0.10` → `11.0.12` | `GHSA-3924-r96c-gp9w` (shared matcher cache) affects 11.0.6–11.0.9, so the previous `11.0.9` pin landed inside the vulnerable range. 11.0.12 is the latest stable and satisfies both `glob`'s `^11.0.12` and the historical ranges of `test-exclude`/Jest |
 
-Both `@zendesk/zcli-themes` (`getTemplates`) and Jest's `test-exclude` use only
-that API surface, so the overrides are safe; review them when bumping `jest` or
-`@zendesk/zcli`, and drop an override once upstream depends on the fixed range.
+Both `@zendesk/zcli-themes` (`getTemplates` → `globSync(pattern, { posix: true })`)
+and Jest's `test-exclude` use only that API surface, so the overrides are safe;
+review them when bumping `jest` or `@zendesk/zcli`, and drop an override once
+upstream depends on the fixed range.
+
+`rimraf` 3 (under `@zendesk/zcli-apps`) is the one consumer that still calls
+`glob()` with a callback, which `glob` 15 no longer supports. It only does so
+for patterns with magic (`glob.hasMagic`), and zcli only removes plain
+directories (`utils.promisify(rimraf)`), so the glob branch is never reached —
+revisit the override if zcli starts removing wildcard paths.
 
 ## Build
 

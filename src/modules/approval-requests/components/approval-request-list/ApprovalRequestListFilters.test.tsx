@@ -67,9 +67,10 @@ describe("ApprovalRequestListFilters", () => {
     await user.click(screen.getByRole("option", { name: "Approved" }));
 
     expect(mockSetApprovalRequestStatus).toHaveBeenCalledWith("approved");
-    waitFor(() => {
-      expect(combobox).toHaveValue("Approved");
-    });
+    // The parent owns the selection (`selectionValue`/`inputValue` come from the
+    // `approvalRequestStatus` prop, which stays `any` here), so assert the other
+    // side effect of the handler instead: it resets the search term.
+    expect(mockSetSearchTerm).toHaveBeenCalledWith("");
   });
 
   it("calls setSearchTerm when the search input changes", async () => {
