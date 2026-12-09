@@ -1,3 +1,10 @@
+## [1.7.1](https://github.com/ivancarlosti/zendeskaarhus/compare/v1.7.0...v1.7.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** patch vulnerable npm advisories and rebuild bundles ([23217a5](https://github.com/ivancarlosti/zendeskaarhus/commit/23217a559bd1ef9a5db4fbd46adf13bf50ff9508))
+
 # [1.7.0](https://github.com/ivancarlosti/zendeskaarhus/compare/v1.6.1...v1.7.0) (2026-12-08)
 
 
