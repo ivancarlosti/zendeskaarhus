@@ -50,7 +50,6 @@ consumers in this tree, and keep `npm test`, `npm run typecheck`,
 `npm audit` green — with the rebuilt bundles shipped, because `dompurify` is
 runtime code.
 
-
 ## Steps
 
 1. Pre-flight security review: `gh pr list --author app/dependabot --state open`,
@@ -79,7 +78,7 @@ runtime code.
    (`require("glob").glob.sync`, `globSync(…, { posix: true })`,
    `promisify(require("rimraf"))(plainDir)`, `zcli` template discovery).
 8. Docs: rewrite the `### Dependency overrides` table in `docs/setup.md`.
-8. Test flake exposed by the coverage run:
+9. Test flake exposed by the coverage run:
    `ApprovalRequestListFilters.test.tsx` asserted the combobox value inside a
    `waitFor` that was **never awaited**, and the assertion could never hold —
    the component is controlled by the `approvalRequestStatus` prop, which the
@@ -90,8 +89,8 @@ runtime code.
    other, real side effect of the handler (`setSearchTerm("")`), which makes
    the suite deterministic.
 
-9. Push, wait for GitHub Actions/CodeQL, re-run the security review
-   (`gh run list`, `gh pr checks --watch`) and merge.
+10. Push, wait for GitHub Actions/CodeQL, re-run the security review
+    (`gh run list`, `gh pr checks --watch`) and merge.
 
 ## Risks
 
@@ -116,3 +115,20 @@ runtime code.
   semantic-release job stamps the next patch.
 - **Out of scope**: nested `minimatch@5` copies (`filelist`, `readdir-glob`)
   are outside every advisory range and are left untouched.
+
+## Outcome
+
+- PR #2 merged as-is (`dompurify` 3.4.18 → 3.5.0); alert #5 went `fixed`.
+- PR #3 (`fix(deps): patch vulnerable npm advisories and rebuild bundles` +
+  the test fix) merged; alerts #4, #6, #7, #8, #9, #10 and #11 went `fixed`
+  at 2026-12-09T13:46:25Z. **0 open Dependabot alerts, 0 open code-scanning
+  alerts, 0 open Dependabot PRs.**
+- `npm audit` went from 21 vulnerabilities (1 critical, 1 high) to **0**.
+- Semantic release cut `v1.7.1`; `Theme Version`, `CodeQL`,
+  `Code scanning AI findings` and `Build Artifacts` all succeeded, and the
+  release ZIP was uploaded.
+- Final lockfile: `cross-spawn` 7.1.2, `dompurify` 3.5.1, `glob` 15.0.3,
+  `minimatch` 11.0.12, `terser` 5.51.4; `assets/shared-bundle.js` carries the
+  `DOMPurify 3.5.1` banner.
+- `glob` 15 and the forced majors held up: 758/758 tests with and without
+  coverage, `tsc --noEmit` clean, `build/validate.py` all gates passed.
